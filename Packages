@@ -32,18 +32,18 @@ Author: reverse
 Name: ysl
 
 Package: com.reverse.ysl
-Version: 1.29.23-2+debug
+Version: 1.30.0-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: reverse
-Installed-Size: 9524
+Installed-Size: 7420
 Depends: gzip (>= 1.12)
-Filename: ./debs/com.reverse.ysl_1.29.23-2+debug_iphoneos-arm64e.deb
-Size: 2157416
-MD5sum: 1ccdf61140dccdaedbc606977d24937c
-SHA1: 7b13a7406630fb97b0bfa73dfa5c26f136f25bc3
-SHA256: 6b7b835115a357fedd5b86b255bb3ded5e4f4632cc2df06d358a9b35a90d3dc2
+Filename: ./debs/com.reverse.ysl_1.30.0-1+debug_iphoneos-arm64e.deb
+Size: 1891880
+MD5sum: 331f6ee08e1cff5d9f211752c832a935
+SHA1: 79b3b43f00efb884b1703fb80221e3f0878589fd
+SHA256: 4c6c835d5a48cfe67c92010068fad5879960e7f36e372f3719e6aaabc0ef7413
 Section: System
-Description: 48.0.0  tiktok us new
+Description: 47.9.0  tiktok us as device check
 Tag: role::hacker
 Author: reverse
 Name: ysl
