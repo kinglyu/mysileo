@@ -15,18 +15,18 @@ Author: reverse
 Name: tiktoksslpinning
 
 Package: com.reverse.ysl
-Version: 1.38.2-1+debug
+Version: 1.38.3-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: reverse
-Installed-Size: 10804
+Installed-Size: 7420
 Depends: gzip (>= 1.12)
-Filename: ./debs/com.reverse.ysl_1.38.2-1+debug_iphoneos-arm64e.deb
-Size: 2333286
-MD5sum: e69dec244e51920ecdd429b68b668787
-SHA1: 7fee1f9e783f0f89b8793391433a45bb341b1827
-SHA256: 1bc5fb41a9fca39fc2ba4550670d32c3b6242adc2f60567221cb859c743517a1
+Filename: ./debs/com.reverse.ysl_1.38.3-1+debug_iphoneos-arm64e.deb
+Size: 1891600
+MD5sum: 62617e02f26733477a866a47a801c212
+SHA1: dae5a50d6878f152c285383109bf4c12054a6b24
+SHA256: 4b1e48f7004d6067e04c809a3af2c9ad7d8bdd77109db0970c7c1c84d566f943
 Section: System
-Description: 48.0.0  tiktok us new
+Description: 47.9.0  tiktok us as device check
 Tag: role::hacker
 Author: reverse
 Name: ysl
