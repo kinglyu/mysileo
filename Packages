@@ -18,13 +18,13 @@ Package: com.reverse.ysl
 Version: 1.61.54-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: reverse
-Installed-Size: 11284
+Installed-Size: 11376
 Depends: gzip (>= 1.12)
 Filename: ./debs/com.reverse.ysl_1.61.54-1+debug_iphoneos-arm64e.deb
-Size: 2471104
-MD5sum: 0fe69e1a71d18f354e69ce1e251d17f5
-SHA1: f6c6699669f1e8a185ec6d1d343fa7c8263b01be
-SHA256: 8683f211fb167034f6044d2bb3f3723dd1d449c0b8bd882f90da9d687572927b
+Size: 2504474
+MD5sum: 2197c71d5bf3f2e89aea7ef0b019f819
+SHA1: 4744ff67cd958750f12af15ef65187bf2de081c3
+SHA256: e6bfcb648d54bc8be64b38c2fe6cd07e713d446b15f555cd92c22ccd8ab6eef0
 Section: System
 Description: 48.2.0  sensor
 Tag: role::hacker
