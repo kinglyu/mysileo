@@ -21,10 +21,10 @@ Maintainer: reverse
 Installed-Size: 11492
 Depends: gzip (>= 1.12)
 Filename: ./debs/com.reverse.ysl_1.61.90-1+debug_iphoneos-arm64e.deb
-Size: 2525656
-MD5sum: 1ba06738345871146e29ae82a609c82f
-SHA1: 0802639a1694346b58f93a935ffe7d3752038910
-SHA256: b566d8e491a1805658ab2ed1603fabc49830e968fa1c923bf43f5a3faf5442a2
+Size: 2525446
+MD5sum: 0044f55e0390908806a6a839ebb0b05e
+SHA1: 8654a924d4c8d9bb1716bef719e444fbfe4a1bff
+SHA256: 1e4557334742257da916f1b1820659a8bc60af8b7cda1f78d90cdf0bcf4cb468
 Section: System
 Description: 48.2.0  sensor dns
 Tag: role::hacker
